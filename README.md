@@ -1,6 +1,10 @@
 # WindowsOS_11
 
+![Platform Windows 11](https://img.shields.io/badge/platform-Windows%2011-2563eb) ![Distribution GitHub Releases](https://img.shields.io/badge/distribution-GitHub%20Releases-0369a1)
+
 ![Jobs出品，必属精品](https://picsum.photos/1500/400)
+
+[toc]
 
 ---
 
